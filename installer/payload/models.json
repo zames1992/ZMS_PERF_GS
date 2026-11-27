@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "path": "app/models/infinisplat_rgb.ckpt",
+      "url": "https://huggingface.co/PLUS-WAVE/InfiniSplat/resolve/455dc3f21f3b2ddba37df65443112882fc6016d2/checkpoints/infinisplat_rgb.ckpt",
+      "sha256": "d68a8c99109f06a264567766bd52d8d9ba81e51d044d0a966c3336160ea7007d",
+      "size": 3142241921
+    },
+    {
+      "path": "app/models/triposplat/background_removal/birefnet.safetensors",
+      "url": "https://huggingface.co/VAST-AI/TripoSplat/resolve/56a96e603204ec410c4da60c13ea4fa09a2169a9/background_removal/birefnet.safetensors",
+      "sha256": "9ab37426bf4de0567af6b5d21b16151357149139362e6e8992021b8ce356a154",
+      "size": 444473596
+    },
+    {
+      "path": "app/models/triposplat/clip_vision/dino_v3_vit_h.safetensors",
+      "url": "https://huggingface.co/VAST-AI/TripoSplat/resolve/56a96e603204ec410c4da60c13ea4fa09a2169a9/clip_vision/dino_v3_vit_h.safetensors",
+      "sha256": "a29ef35101a16966972a0d50732a6f3a608ff7cfffb2afa9bbe9007cb842cc53",
+      "size": 1681247696
+    },
+    {
+      "path": "app/models/triposplat/diffusion_models/triposplat_fp16.safetensors",
+      "url": "https://huggingface.co/VAST-AI/TripoSplat/resolve/56a96e603204ec410c4da60c13ea4fa09a2169a9/diffusion_models/triposplat_fp16.safetensors",
+      "sha256": "c870b97ac1d6bc9177608a5ec625e19ef9f3c5019aa68f64b0fb7803abcd6d20",
+      "size": 741106994
+    },
+    {
+      "path": "app/models/triposplat/vae/flux2-vae.safetensors",
+      "url": "https://huggingface.co/VAST-AI/TripoSplat/resolve/56a96e603204ec410c4da60c13ea4fa09a2169a9/vae/flux2-vae.safetensors",
+      "sha256": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5",
+      "size": 336213556
+    },
+    {
+      "path": "app/models/triposplat/vae/triposplat_vae_decoder_fp16.safetensors",
+      "url": "https://huggingface.co/VAST-AI/TripoSplat/resolve/56a96e603204ec410c4da60c13ea4fa09a2169a9/vae/triposplat_vae_decoder_fp16.safetensors",
+      "sha256": "ed0d0c3d43b599e326845d0ec70f3cf77be9a55e2d97627ac3b34d2830763cc8",
+      "size": 576148442
+    }
+  ]
+}

@@ -1,0 +1,611 @@
+{
+  "schema": 1,
+  "artifacts": [
+    {
+      "id": "antlr4-python3-runtime-4.9.3",
+      "file": "antlr4-python3-runtime-4.9.3.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/3e/38/7859ff46355f76f8d19459005ca000b6e7012f2f1ca597746cbcd1fbfe5e/antlr4-python3-runtime-4.9.3.tar.gz",
+      "sha256": "f224469b4168294902bb1efa80a8bf7855f24c99aef99cbefc1bcd3cce77881b",
+      "size": 117034,
+      "kind": "antlr-sdist",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "anyio-4.14.2",
+      "file": "anyio-4.14.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/da/35/f2287558c17e29fafc8ef3daf819bb9834061cfa43bff8014f7df7f63bdc/anyio-4.14.2-py3-none-any.whl",
+      "sha256": "9f505dda5ac9f0c8309b5e8bd445a8c2bf7246f3ce950121e45ea15bc41d1494",
+      "size": 125813,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "certifi-2026.6.17",
+      "file": "certifi-2026.6.17-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ef/2f/c5464532e965badff2f4c4c1a3a83f5697f0d7c407ed0cda44aaa99bb451/certifi-2026.6.17-py3-none-any.whl",
+      "sha256": "2227dcbaafe0d2f59279d1762ddddc37783ed4354594f194ffc31d20f41fc3db",
+      "size": 133289,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "click-8.4.2",
+      "file": "click-8.4.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/fb/e2/79c688af8b210d232694e31e59da9f6ec747bae31c3f5946e4e9b98860d5/click-8.4.2-py3-none-any.whl",
+      "sha256": "e6f9f66136c816745b9d65817da91d61d957fb16e02e4dcd0552553c5a197b76",
+      "size": 119243,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "cloudpickle-3.1.2",
+      "file": "cloudpickle-3.1.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/88/39/799be3f2f0f38cc727ee3b4f1445fe6d5e4133064ec2e4115069418a5bb6/cloudpickle-3.1.2-py3-none-any.whl",
+      "sha256": "9acb47f6afd73f60dc1df93bb801b472f05ff42fa6c84167d25cb206be1fbf4a",
+      "size": 22228,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "colorama-0.4.6",
+      "file": "colorama-0.4.6-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+      "size": 25335,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "CPython-3.10.22",
+      "file": "cpython-3.10.22+20261009-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261009/cpython-3.10.22%2B20261009-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+      "sha256": "f20288c45ff11e7fe026f40ddcfb2acfe695cec18860746639e289142a589745",
+      "size": 22008461,
+      "kind": "python-tar",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "dacite-1.9.3",
+      "file": "dacite-1.9.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/07/37/b65fe29f4dd0edb6c550916439bda4b351f1bda385740ebe29a4fcc1fead/dacite-1.9.3-py3-none-any.whl",
+      "sha256": "709a5ce19b3e888ddc488aa07c3cb6c9829197645e5ecd4e517a7cc1d9f40529",
+      "size": 16973,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "einops-0.8.2",
+      "file": "einops-0.8.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/2a/09/f8d8f8f31e4483c10a906437b4ce31bdf3d6d417b73fe33f1a8b59e34228/einops-0.8.2-py3-none-any.whl",
+      "sha256": "54058201ac7087911181bfec4af6091bb59380360f069276601256a76af08193",
+      "size": 65638,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "exceptiongroup-1.3.1",
+      "file": "exceptiongroup-1.3.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/8a/0e/97c33bf5009bdbac74fd2beace167cab3f978feb69cc36f1ef79360d6c4e/exceptiongroup-1.3.1-py3-none-any.whl",
+      "sha256": "a7a39a3bd276781e98394987d3a5701d0c4edffb633bb7a5144577f82c773598",
+      "size": 16740,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "filelock-3.29.0",
+      "file": "filelock-3.29.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/81/47/dd9a212ef6e343a6857485ffe25bba537304f1913bdbed446a23f7f592e1/filelock-3.29.0-py3-none-any.whl",
+      "sha256": "96f5f6344709aa1572bbf631c640e4ebeeb519e08da902c39a001882f30ac258",
+      "size": 39812,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "fsspec-2026.4.0",
+      "file": "fsspec-2026.4.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d5/0c/043d5e551459da400957a1395e0febbf771446ff34291afcbe3d8be2a279/fsspec-2026.4.0-py3-none-any.whl",
+      "sha256": "11ef7bb35dab8a394fde6e608221d5cf3e8499401c249bebaeaad760a1a8dec2",
+      "size": 203402,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "h11-0.16.0",
+      "file": "h11-0.16.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+      "size": 37515,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "hf-xet-1.5.2",
+      "file": "hf_xet-1.5.2-cp38-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/e9/f8/68b01c5c2edb56ac9a67b3d076ffddcb90867abaee923923eb34e7a14e76/hf_xet-1.5.2-cp38-abi3-win_amd64.whl",
+      "sha256": "ecf63d1cb69a9a7319910f8f83fcf9b46e7a32dfcf4b8f8eeddb55f647306e65",
+      "size": 3988373,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "httpcore-1.0.9",
+      "file": "httpcore-1.0.9-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl",
+      "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+      "size": 78784,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "httpx-0.28.1",
+      "file": "httpx-0.28.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/2a/39/e50c7c3a983047577ee07d2a9e53faf5a69493943ec3f6a384bdc792deb2/httpx-0.28.1-py3-none-any.whl",
+      "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad",
+      "size": 73517,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "huggingface_hub-1.24.0",
+      "file": "huggingface_hub-1.24.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/5f/c3/aeaaf3911d2529614be18d1c8b5496afc185560e76568063d517283318af/huggingface_hub-1.24.0-py3-none-any.whl",
+      "sha256": "6ed4120a84a6beec900640aa7e346bd766a6b7341e41526fef5dc8bd81fb7d59",
+      "size": 771904,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "hydra-core-1.3.6",
+      "file": "hydra_core-1.3.6-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d5/fd/612cc7905787100dc9225ae6ad71b42b60cbc23cd56ca55afcdd1e000f81/hydra_core-1.3.6-py3-none-any.whl",
+      "sha256": "55951f49c7e19c29f4281cce2eeaa6e73ef6c5620093a4efb402a7e4b839fc38",
+      "size": 163055,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "idna-3.18",
+      "file": "idna-3.18-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/1e/5e/d4e9f1a599fb8e573b7b87160658329fbf28d19eac2718f51fc3def3aa5a/idna-3.18-py3-none-any.whl",
+      "sha256": "7f952cbe720b688055e3f87de14f5c3e5fdaa8bc3928985c4077ca689de849a2",
+      "size": 65455,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "ImageIO-2.37.4",
+      "file": "imageio-2.37.4-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/3e/2d/ca050652104bab2cf55e569db2a178b1b61cb041fef28307f2db383f6d9f/imageio-2.37.4-py3-none-any.whl",
+      "sha256": "1ab2e22c8debf700f24c3ac43e8f95f3b3a8110c83b93411e97b4b0b2cd1c7e6",
+      "size": 318000,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "imageio-ffmpeg-0.7.0",
+      "file": "imageio_ffmpeg-0.7.0-py3-none-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/e5/55/1d50cdd78d862a30c2ce44f01cea387f77b364b21fa2fecf1590258b215b/imageio_ffmpeg-0.7.0-py3-none-win_amd64.whl",
+      "sha256": "7a22b45f60321d4172bdf2bc61f716bce4c81b85727bd59c7c7e371055a6a440",
+      "size": 31247004,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "jaxtyping-0.3.7",
+      "file": "jaxtyping-0.3.7-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/78/42/caf65e9a0576a3abadc537e2f831701ba9081f21317fb3be87d64451587a/jaxtyping-0.3.7-py3-none-any.whl",
+      "sha256": "303ab8599edf412eeb40bf06c863e3168fa186cf0e7334703fa741ddd7046e66",
+      "size": 56101,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "Jinja2-3.1.6",
+      "file": "jinja2-3.1.6-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+      "size": 134899,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "joblib-1.6.0",
+      "file": "joblib-1.6.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/18/53/84099323c2ec4be98d935f63c033ac4151ee83836ca1050ede3b3aadf155/joblib-1.6.0-py3-none-any.whl",
+      "sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+      "size": 306115,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "lightning-utilities-0.15.3",
+      "file": "lightning_utilities-0.15.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/25/f4/ead6e0e37209b07c9baa3e984ccdb0348ca370b77cea3aaea8ddbb097e00/lightning_utilities-0.15.3-py3-none-any.whl",
+      "sha256": "6c55f1bee70084a1cbeaa41ada96e4b3a0fea5909e844dd335bd80f5a73c5f91",
+      "size": 31906,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "MarkupSafe-3.0.3",
+      "file": "markupsafe-3.0.3-cp310-cp310-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/d6/25/55dc3ab959917602c96985cb1253efaa4ff42f71194bddeb61eb7278b8be/markupsafe-3.0.3-cp310-cp310-win_amd64.whl",
+      "sha256": "c4ffb7ebf07cfe8931028e3e4c85f0357459a3f9f9490886198848f4fa002ec8",
+      "size": 15056,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "mpmath-1.3.0",
+      "file": "mpmath-1.3.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl",
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "size": 536198,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "networkx-3.4.2",
+      "file": "networkx-3.4.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/b9/54/dd730b32ea14ea797530a4479b2ed46a6fb250f682a9cfb997e968bf0261/networkx-3.4.2-py3-none-any.whl",
+      "sha256": "df5d4365b724cf81b8c6a7312509d0c22386097011ad1abe274afd5e9d3bbc5f",
+      "size": 1723263,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "numpy-1.26.4",
+      "file": "numpy-1.26.4-cp310-cp310-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/19/77/538f202862b9183f54108557bfda67e17603fc560c384559e769321c9d92/numpy-1.26.4-cp310-cp310-win_amd64.whl",
+      "sha256": "b97fe8060236edf3662adfc2c633f56a08ae30560c56310562cb4f95500022d5",
+      "size": 15808905,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "numpy-2.5.5",
+      "file": "numpy-2.5.5-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/d1/71/b1ce51834c21020d189332979d38ba7350eb6cd7ca8c8ec424a663b0ca6f/numpy-2.5.5-cp312-cp312-win_amd64.whl",
+      "sha256": "919eb420662b0b4ba34889df503f3d5329775b0c1d5f7e5f5af4fba8315b1e30",
+      "size": 12580189,
+      "kind": "wheel",
+      "targets": [
+        "viewer"
+      ]
+    },
+    {
+      "id": "omegaconf-2.3.1",
+      "file": "omegaconf-2.3.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a4/0e/152509871bf30df6fc38569f52a2db9b55dd41aae957adae50a053ac7778/omegaconf-2.3.1-py3-none-any.whl",
+      "sha256": "3d701d14e9a8828f1edd28bb70b725908b34277cdd72cf7d6a83f94dadc6b6a0",
+      "size": 79502,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "opencv-python-headless-4.11.0.86",
+      "file": "opencv_python_headless-4.11.0.86-cp37-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/86/8a/69176a64335aed183529207ba8bc3d329c2999d852b4f3818027203f50e6/opencv_python_headless-4.11.0.86-cp37-abi3-win_amd64.whl",
+      "sha256": "6c304df9caa7a6a5710b91709dd4786bf20a74d57672b3c31f7033cc638174ca",
+      "size": 39402386,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "opencv-python-headless-5.1.0.95",
+      "file": "opencv_python_headless-5.1.0.95-cp37-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/26/d1/a52c8d8e1cecf86725930170dfba1c7c1f59674ac8f131e96583aa41433d/opencv_python_headless-5.1.0.95-cp37-abi3-win_amd64.whl",
+      "sha256": "2fd11ce2e88feb28869ad5762a31546ce0062e7c55c130c425ccd3918a19e4fa",
+      "size": 47789463,
+      "kind": "wheel",
+      "targets": [
+        "viewer"
+      ]
+    },
+    {
+      "id": "packaging-26.2",
+      "file": "packaging-26.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/df/b2/87e62e8c3e2f4b32e5fe99e0b86d576da1312593b39f47d8ceef365e95ed/packaging-26.2-py3-none-any.whl",
+      "sha256": "5fc45236b9446107ff2415ce77c807cee2862cb6fac22b8a73826d0693b0980e",
+      "size": 100195,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "pillow-12.2.0",
+      "file": "pillow-12.2.0-cp310-cp310-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/e7/34/fc4cb5204896465842767b96d250c08410f01f2f28afc43b257de842eed5/pillow-12.2.0-cp310-cp310-win_amd64.whl",
+      "sha256": "673aa32138f3e7531ccdbca7b3901dba9b70940a19ccecc6a37c77d5fdeb05b5",
+      "size": 7083523,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "pillow-13.0.0",
+      "file": "pillow-13.0.0-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl",
+      "sha256": "ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b",
+      "size": 7272166,
+      "kind": "wheel",
+      "targets": [
+        "viewer"
+      ]
+    },
+    {
+      "id": "plyfile-1.1.3",
+      "file": "plyfile-1.1.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/22/22/1755bb4c7db15bb1ed63b4eb7a7fc133bf42a3f9cc806c0d5941e107ba90/plyfile-1.1.3-py3-none-any.whl",
+      "sha256": "581302f07b1c298431dcaa9038bba2ae80f3f7868b29ccb826a07bc4488ff38a",
+      "size": 36455,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "plyfile-1.1.5",
+      "file": "plyfile-1.1.5-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/99/69/3452dd12683d722bc33758c8875fb8a812df21f3ee339293aebf97bc2340/plyfile-1.1.5-py3-none-any.whl",
+      "sha256": "675c0fc22b949c49398f5ed6725a1d781f6a9f7625b42232c02198f6509c4ae3",
+      "size": 36463,
+      "kind": "wheel",
+      "targets": [
+        "viewer"
+      ]
+    },
+    {
+      "id": "CPython-3.12.9",
+      "file": "python-3.12.9-embed-amd64.zip",
+      "url": "https://www.python.org/ftp/python/3.12.9/python-3.12.9-embed-amd64.zip",
+      "sha256": "615861fb801e8b04c847598db4e1e46e4b046295017caa37cb5486dde72b5865",
+      "size": 11098289,
+      "kind": "bootstrap",
+      "targets": [
+        "viewer"
+      ]
+    },
+    {
+      "id": "PyYAML-6.0.3",
+      "file": "pyyaml-6.0.3-cp310-cp310-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/2a/fa/926c003379b19fca39dd4634818b00dec6c62d87faf628d1394e137354d4/pyyaml-6.0.3-cp310-cp310-win_amd64.whl",
+      "sha256": "bdb2c67c6c1390b63c6ff89f210c8fd09d9a1217a465701eac7316313c915e4c",
+      "size": 158561,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "safetensors-0.8.0",
+      "file": "safetensors-0.8.0-cp310-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/1b/6d/3fba214c1e5e0f69991677ec3bc17023f0421776975e1de0c682dca475e2/safetensors-0.8.0-cp310-abi3-win_amd64.whl",
+      "sha256": "096ec1a98435df7beb08853bb5aa9081a84f23d0adc67ed1a0a10550f608373f",
+      "size": 355540,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "scikit-learn-1.7.2",
+      "file": "scikit_learn-1.7.2-cp310-cp310-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/7f/9b/87961813c34adbca21a6b3f6b2bea344c43b30217a6d24cc437c6147f3e8/scikit_learn-1.7.2-cp310-cp310-win_amd64.whl",
+      "sha256": "ca250e6836d10e6f402436d6463d6c0e4d8e0234cfb6a9a47835bd392b852ce5",
+      "size": 8886969,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "scipy-1.15.3",
+      "file": "scipy-1.15.3-cp310-cp310-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/d1/84/55bc4881973d3f79b479a5a2e2df61c8c9a04fcb986a213ac9c02cfb659b/scipy-1.15.3-cp310-cp310-win_amd64.whl",
+      "sha256": "9d61e97b186a57350f6d6fd72640f9e99d5a4a2b8fbf4b9ee9a841eab327dc13",
+      "size": 41259201,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "scipy-1.18.1",
+      "file": "scipy-1.18.1-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/39/e7/979fd14e75008623df31ba70d6bb144700f68feadcea042021c06a05bf82/scipy-1.18.1-cp312-cp312-win_amd64.whl",
+      "sha256": "5e4d44984abc0020154ea81b247adeddcc3ac5527b975ff798bd1ba0adc513c2",
+      "size": 36658278,
+      "kind": "wheel",
+      "targets": [
+        "viewer"
+      ]
+    },
+    {
+      "id": "slangpy-0.42.0",
+      "file": "slangpy-0.42.0-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/b7/b8/94d067236898b5bec62a7ae682c296ba2310ebf9aa894bb32de9a4cfd478/slangpy-0.42.0-cp312-cp312-win_amd64.whl",
+      "sha256": "82e212b7b195aeafb23ab43a43069980e3be0952f91869b65b5b4288bad9129d",
+      "size": 78280523,
+      "kind": "wheel",
+      "targets": [
+        "viewer"
+      ]
+    },
+    {
+      "id": "sympy-1.14.0",
+      "file": "sympy-1.14.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+      "size": 6299353,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "termcolor-3.3.0",
+      "file": "termcolor-3.3.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/33/d1/8bb87d21e9aeb323cc03034f5eaf2c8f69841e40e4853c2627edf8111ed3/termcolor-3.3.0-py3-none-any.whl",
+      "sha256": "cf642efadaf0a8ebbbf4bc7a31cec2f9b5f21a9f726f4ccbb08192c9c26f43a5",
+      "size": 7734,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "threadpoolctl-3.6.0",
+      "file": "threadpoolctl-3.6.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/32/d5/f9a850d79b0851d1d4ef6456097579a9005b31fea68726a4ae5f2d82ddd9/threadpoolctl-3.6.0-py3-none-any.whl",
+      "sha256": "43a0b8fd5a2928500110039e43a5eed8480b918967083ea48dc3ab9f13c4a7fb",
+      "size": 18638,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "timm-1.0.29",
+      "file": "timm-1.0.29-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/5e/b7/19267ec60740ef1899d265272bff3623f19fe7f7bf1022fb098766db2134/timm-1.0.29-py3-none-any.whl",
+      "sha256": "4266486e355c9beb9432e689de580d09e2efe7fa92a9a79e76c03e7763eac724",
+      "size": 2633555,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "torch-2.8.0+cu128",
+      "file": "torch-2.8.0+cu128-cp310-cp310-win_amd64.whl",
+      "url": "https://download-r2.pytorch.org/whl/cu128/torch-2.8.0%2Bcu128-cp310-cp310-win_amd64.whl",
+      "sha256": "43938e9a174c90e5eb9e906532b2f1e21532bbfa5a61b65193b4f54714d34f9e",
+      "size": 3461427674,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "torchmetrics-1.8.2",
+      "file": "torchmetrics-1.8.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/02/21/aa0f434434c48490f91b65962b1ce863fdcce63febc166ca9fe9d706c2b6/torchmetrics-1.8.2-py3-none-any.whl",
+      "sha256": "08382fd96b923e39e904c4d570f3d49e2cc71ccabd2a94e0f895d1f0dac86242",
+      "size": 983161,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "torchvision-0.23.0+cu128",
+      "file": "torchvision-0.23.0+cu128-cp310-cp310-win_amd64.whl",
+      "url": "https://download-r2.pytorch.org/whl/cu128/torchvision-0.23.0%2Bcu128-cp310-cp310-win_amd64.whl",
+      "sha256": "8ec6f2281ef5d52471b01b99eb04243d0c2cccb1972ba43217085025fe5a6c3f",
+      "size": 7540139,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "tqdm-4.68.4",
+      "file": "tqdm-4.68.4-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/22/2a/5e5e750890ada51017d18d0d4c30da696e5b5bd3180947729927628fc3cb/tqdm-4.68.4-py3-none-any.whl",
+      "sha256": "5168118b2368f48c561afda8020fd79195b1bdb0bdf8086b88442c267a315dc2",
+      "size": 676612,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    },
+    {
+      "id": "typing_extensions-4.16.0",
+      "file": "typing_extensions-4.16.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "size": 45571,
+      "kind": "wheel",
+      "targets": [
+        "inference",
+        "viewer"
+      ]
+    },
+    {
+      "id": "wadler_lindig-0.1.8",
+      "file": "wadler_lindig-0.1.8-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/00/0b/b170089cd44848f25dbc9efda08e5aa4a8402d9a13f0d4d0f3d7808be539/wadler_lindig-0.1.8-py3-none-any.whl",
+      "sha256": "8671e8c98449ae3f4e4ba720eccd63a502b3983042f8d112b49a9c6be49e8d92",
+      "size": 20840,
+      "kind": "wheel",
+      "targets": [
+        "inference"
+      ]
+    }
+  ]
+}
